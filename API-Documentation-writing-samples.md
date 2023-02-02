@@ -34,6 +34,42 @@ As a Developer using the Stripe API......update charges, change......
 
  - Check the balance on a credit card
  - .....
+### Balance
+You can use the Balance request to find out the amount available on the credit card....
+
+`GET` operation is possible for this request!
+
+End-point for this operation: 
+
+`{{baseUrl}}/v1/balance`
+
+
+Responses will return standard codes.
+
+Response Code `200: OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
 
 
 

@@ -74,7 +74,7 @@ There are numerous Stripe API requests with corresponding responses such as retr
 | Update a charge| Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged |
 
 
-## Functionality
+# Functionality
 
 ### Balance
 

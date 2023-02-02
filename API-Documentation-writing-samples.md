@@ -127,7 +127,7 @@ Retrieves the current account balance, based on the authentication that was used
 Returns a list of transactions that have contributed to the Stripe account balance.
 
 **Parameters**: 
-| **Key** | **Value** |
+| **Key** | **Value** | **Description** |
 | --| ---|
 | currency| `<string>` | Only return transactions in a certain currency|
 | ending_before| `<string>` |A cursor for use in pagination|

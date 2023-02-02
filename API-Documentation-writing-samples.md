@@ -80,7 +80,7 @@ There are numerous Stripe API requests with corresponding responses such as retr
 
 This is an object that represents your Stripe balance. You can retrieve it to see the current balance on your Stripe account, as well as retrieve the balance history. The available and pending amounts for each currency are broken down further by payment source types.
 
-#### Retrieve balance
+- **Retrieve balance**
 
 Retrieves the current account balance, based on the authentication that was used to make the request.
 

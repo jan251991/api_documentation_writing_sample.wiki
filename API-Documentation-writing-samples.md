@@ -121,6 +121,8 @@ Retrieves the current account balance, based on the authentication that was used
 ```
 
 
+***
+
 
 - **List all balance transactions**
 

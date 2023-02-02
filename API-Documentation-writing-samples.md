@@ -141,6 +141,14 @@ Returns a list of transactions that have contributed to the Stripe account balan
 
 **End-point for this operation:** 
 
-`{{baseUrl}}/v1/balance`
+`{{baseUrl}}/v1/balance_transactions`
 
 **Response:**
+```js
+{
+    "object": "list",
+    "data": [],
+    "has_more": false,
+    "url": "/v1/balance_transactions"
+}
+```

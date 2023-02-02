@@ -128,7 +128,7 @@ Returns a list of transactions that have contributed to the Stripe account balan
 
 **Parameters**: 
 | **Key** | **Value** | **Description** |
-| --| ---|
+| --| ---|---|
 | currency| `<string>` | Only return transactions in a certain currency|
 | ending_before| `<string>` |A cursor for use in pagination|
 | limit| integer |A limit on the number of objects to be returned. Limit can range between 1 and 100, and the default is 10|

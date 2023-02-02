@@ -119,3 +119,26 @@ Retrieves the current account balance, based on the authentication that was used
     ]
 }
 ```
+
+
+
+- **List all balance transactions**
+
+Returns a list of transactions that have contributed to the Stripe account balance.
+
+**Parameters**: 
+| **Key** | **Value** |
+| --| ---|
+| currency| `<string>` | Only return transactions in a certain currency|
+| ending_before| `<string>` |A cursor for use in pagination|
+| limit| integer |A limit on the number of objects to be returned. Limit can range between 1 and 100, and the default is 10|
+
+
+
+`GET` operation is possible for this request!
+
+**End-point for this operation:** 
+
+`{{baseUrl}}/v1/balance`
+
+**Response:**

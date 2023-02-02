@@ -6,7 +6,11 @@ This is the technical writing portfolio of Jan Hinkelman.
 
 ## Introduction
 
- - what is stripe; What's this API all about; Use this for .........
+**Stripe** API is based around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). It has predictable, resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
+
+Stripe API can be used in test mode, which will not affect your live data or interact with the banking networks. To determine whether the request is live mode or test mode, you must use the API key [authenticate](https://stripe.com/docs/api#authentication).
+
+> NOTE: Stripe API does not support bulk updates (you can work only on one object per request).
 ## How to Connect to the Stripe API
    To connect to the Stripe API you need to use the https://.......
 You also need to register for an account on stripe.com, to be able to get full access.
@@ -24,7 +28,8 @@ give an example how how it may look like:
 ## Request and Responses of the Stripe API
 what are the requests you can use.....
 what can you respect as a response....
-
+200 OK....
+400 Bad Request...
 
 
 ## Functionality
@@ -43,7 +48,7 @@ End-point for this operation:
 
 `{{baseUrl}}/v1/balance`
 
-
+#### Responses
 Responses will return standard codes.
 
 Response Code `200: OK`
@@ -70,6 +75,10 @@ Response Code `200: OK`
         }
     ]
 }`
+
+#### Parameters: 
+
+`parameter1` - this is when you should use it (integer, string, JSON file, optional or mandatory?; do we have prefixed values? enter an example....
 
 
 

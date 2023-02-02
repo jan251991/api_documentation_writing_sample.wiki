@@ -152,3 +152,5 @@ Returns a list of transactions that have contributed to the Stripe account balan
     "url": "/v1/balance_transactions"
 }
 ```
+
+***

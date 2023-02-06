@@ -8,7 +8,7 @@ This is the technical writing portfolio of Jan Hinkelman.
 
 ## Introduction
 
-**Stripe** API is based around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). It has predictable, resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
+**Stripe API** is based around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). It has predictable, resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
 Stripe API can be used in test mode, which will not affect your live data or interact with the banking networks. To determine whether the request is live mode or test mode, you must use the API key [authenticate](https://stripe.com/docs/api#authentication).
 

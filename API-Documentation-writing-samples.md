@@ -21,7 +21,7 @@ To connect to the Stripe API navigate to [Stripe](https://stripe.com) and regist
 ## Authentication
 Stripe API uses [API keys](https://stripe.com/docs/keys) to authenticate requests. After registering, you can view and manage your API keys in your Stripe Dashboard by navigating to **API keys** (in the top of the dashboard search for **keys** and click on **Developers > API keys**).
 
-Stripe API supports the **bearer token** method of Authentication with the felp of **secret keyes**. These keys can be used for following purposes:
+Stripe API supports the **bearer token** method of Authentication with the help of **secret keyes**. These keys can be used for following purposes:
 
 - test mode which uses the prefix **sk_test_**
 > Example:
@@ -66,12 +66,12 @@ There are numerous Stripe API requests with corresponding responses such as retr
 
 | **API Request** | **summary** |
 | --| ---|
-| Retrieve balance| Retrieves the current account balance, based on the authentication that was used to make the request|
-| Retrieve a balance transaction| Retrieves the balance transaction with the given ID |
-| List all balance transactions| Returns a list of transactions that have contributed to the Stripe account balance (e.g., charges, transfers, and so forth). The transactions are returned in sorted order, with the most recent transactions appearing first |
+| Retrieve balance| Retrieves the current account balance, based on the authentication that was used to make the request.|
+| Retrieve a balance transaction| Retrieves the balance transaction with the given ID. |
+| List all balance transactions| Returns a list of transactions that have contributed to the Stripe account balance (e.g., charges, transfers, and so forth). The transactions are returned in sorted order, with the most recent transactions appearing first. |
 | Create a charge| To charge a credit card or other payment source, you create a Charge object. If your API key is in test mode, the supplied payment source (e.g., card) won’t actually be charged, although everything else will occur as if in live mode. (Stripe assumes that the charge would have completed successfully) |
-| Retrieve a charge| Retrieves the details of a charge that has previously been created. Supply the unique charge ID that was returned from your previous request, and Stripe will return the corresponding charge information. The same information is returned when creating or refunding the charge |
-| Update a charge| Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged |
+| Retrieve a charge| Retrieves the details of a charge that has previously been created. Supply the unique charge ID that was returned from your previous request, and Stripe will return the corresponding charge information. The same information is returned when creating or refunding the charge. |
+| Update a charge| Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged. |
 
 
 # Functionality

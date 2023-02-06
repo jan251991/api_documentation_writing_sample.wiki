@@ -14,9 +14,9 @@
 4. [Return errors](#Return-errors)
 5. [Stripe API requests and responses](#Stripe-API-requests-and-responses)
 6. [Functionality](#Functionality)
-6.1 [Balance](#balance)
+7. [Balance](#balance)
 
-## Introduction
+## 1. Introduction
 
 **Stripe API** is based around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). It has predictable, resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
@@ -24,11 +24,11 @@ Stripe API can be used in test mode, which will not affect your live data or int
 
 > **NOTE**: Stripe API does not support bulk updates (you can work only on one object per request).
 
-## How to Connect to Stripe API
+## 2. How to Connect to Stripe API
 
 To connect to the Stripe API navigate to [Stripe](https://stripe.com) and register for an account.
 
-## Authentication
+## 3. Authentication
 Stripe API uses [API keys](https://stripe.com/docs/keys) to authenticate requests. After registering, you can view and manage your API keys in your Stripe Dashboard by navigating to **API keys** (in the top of the dashboard search for **keys** and click on **Developers > API keys**).
 
 Stripe API supports the **bearer token** method of Authentication with the help of **secret keyes**. These keys can be used for following purposes:
@@ -45,7 +45,7 @@ You can also use [restricted API keys](https://stripe.com/docs/keys#limiting-acc
 
 > **NOTE**: All API requests must be made over [HTTPS](http://en.wikipedia.org/wiki/HTTP_Secure). Calls that are made over plain HTTP will fail. API requests without authentication will likewise fail.
 
-## Return errors
+## 4. Return errors
 Stripe uses conventional HTTP response codes to indicate the success or failure of an API request. 
 
 | Range | Indication |
@@ -68,7 +68,7 @@ Stripe uses conventional HTTP response codes to indicate the success or failure 
 | 500, 502, 503, 504 - Server Errors| Something went wrong on Stripe's end |
 
 
-## Stripe API requests and responses
+## 5. Stripe API requests and responses
 
 There are numerous Stripe API requests with corresponding responses such as retrieving the current balance of your Stripe account, listing all balance transactions, or creating, retrieving, and updating a charge.
 
@@ -84,7 +84,7 @@ There are numerous Stripe API requests with corresponding responses such as retr
 | Update a charge| Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged. |
 
 
-## Functionality
+## 6. Functionality
 
 ### Balance
 

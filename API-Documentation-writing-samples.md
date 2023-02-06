@@ -14,7 +14,7 @@
 4. [Return errors](#Return-errors)
 5. [Stripe API requests and responses](#Stripe-API-requests-and-responses)
 6. [Functionality](#Functionality)
-7. [Balance](#balance)
+
 
 ## 1. Introduction
 

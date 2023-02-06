@@ -3,6 +3,18 @@
 
 <img src="https://paymentsplugin.com/assets/blog-images/stripe-api-keys-large.png"  width="800" height="300">
 
+
+
+
+
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [How to Connect to Stripe API](#How to Connect to Stripe API)
+3. [Return errors](#Return errors)
+4. [Stripe API requests and responses](#Stripe API requests and responses)
+5. [Functionality](#Functionality)
+6. [Balance](#Balance)
+
 ## Introduction
 
 **Stripe API** is based around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). It has predictable, resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.

@@ -14,7 +14,7 @@
 4. [Return errors](#Return-errors)
 5. [Stripe API requests and responses](#Stripe-API-requests-and-responses)
 6. [Functionality](#Functionality)
-7. [Balance](#balance)
+6.1 [Balance](#balance)
 
 ## Introduction
 
@@ -84,7 +84,7 @@ There are numerous Stripe API requests with corresponding responses such as retr
 | Update a charge| Updates the specified charge by setting the values of the parameters passed. Any parameters not provided will be left unchanged. |
 
 
-# Functionality
+## Functionality
 
 ### Balance
 

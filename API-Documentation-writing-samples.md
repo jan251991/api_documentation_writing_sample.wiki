@@ -9,11 +9,12 @@
 
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [How to Connect to Stripe API](#How to Connect to Stripe API)
-3. [Return errors](#Return errors)
-4. [Stripe API requests and responses](#Stripe API requests and responses)
+2. [Authentication](##Authentication)
+2. [How to Connect to Stripe API](##How to Connect to Stripe API)
+3. [Return errors](##Return errors)
+4. [Stripe API requests and responses](##Stripe API requests and responses)
 5. [Functionality](#Functionality)
-6. [Balance](#Balance)
+6. [Balance](###Balance)
 
 ## Introduction
 

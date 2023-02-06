@@ -1,6 +1,3 @@
-This is the technical writing portfolio of Jan Hinkelman.
-
-
 
 # Sample Stripe API Documentation
 

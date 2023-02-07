@@ -27,7 +27,7 @@ Stripe API can be used in test mode, which will not affect your live data or int
 ## 2. How to Connect to Stripe API
 
 To connect to the Stripe API navigate to [Stripe](https://stripe.com) and register for an account.
-![](https://restaurant.eatapp.co/hubfs/image%20(2)-png-2.png)
+![](https://www.ejadlabs.com/wp-content/uploads/2020/07/STRIPE1.jpg)
 
 ## 3. Authentication
 Stripe API uses [API keys](https://stripe.com/docs/keys) to authenticate requests. After registering, you can view and manage your API keys in your Stripe Dashboard by navigating to **API keys** (in the top of the dashboard search for **keys** and click on **Developers > API keys**).

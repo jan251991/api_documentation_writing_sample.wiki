@@ -27,6 +27,7 @@ Stripe API can be used in test mode, which will not affect your live data or int
 ## 2. How to Connect to Stripe API
 
 To connect to the Stripe API navigate to [Stripe](https://stripe.com) and register for an account.
+
 ![](https://www.ejadlabs.com/wp-content/uploads/2020/07/STRIPE1.jpg)
 
 ## 3. Authentication

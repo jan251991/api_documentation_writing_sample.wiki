@@ -16,7 +16,6 @@ This User Guide contains information and detailed steps on setting up the Dell D
 The Dell Docking Station WD19 is a device that connects all your electronic devices to your computer through a USB Type-C cable interface. Connecting the computer to the docking station allows you to access all peripherals (mouse, keyboard, stereo speakers, external hard drive, and large-screen displays) without having to plug each one into the computer.
 
 ![](https://c1.neweggimages.com/ProductImage/V1DSD21072313N5AL.jpg)
-
 **Dell Docking Station WD19 130W**
 
 ## Concept

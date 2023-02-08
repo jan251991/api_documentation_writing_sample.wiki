@@ -1,23 +1,21 @@
 
 
 
-Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
+This User Guide contains information and detailed steps on setting up the Dell Docking Station WD19 for your electronic devices.
 
-# Instructions
+# Table of Contents
 
-1. Choose the project to document.
+1. [Introduction](#Introduction)
 2. Define your target audience.
 3. Define the deliverable you will create for your target audience.
 4. Develop the UA asset.
 5. Publish the UA asset.
 
-# Templates
+# Introduction
 
-To make your work easier, there are several templates that represent the different information types you can use to write your software documentation. When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
+The Dell Docking Station WD19 is a device that connects all your electronic devices to your computer through a USB Type-C cable interface. Connecting the computer to the docking station allows you to access all peripherals (mouse, keyboard, stereo speakers, external hard drive, and large-screen displays) without having to plug each one into the computer.
 
-|Information type| Description|
-|----------------|------------|
-|||
+![](https://www.njuskalo.hr/image-w920x690/prijenosnici-oprema-ostalo/dockin-station-dell-wd19-jamstvo-36-mjeseci-slika-170618577.jpg)
 
 ## Concept
 

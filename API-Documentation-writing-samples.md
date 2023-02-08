@@ -4,7 +4,6 @@
 <img src="https://paymentsplugin.com/assets/blog-images/stripe-api-keys-large.png"  width="800" height="300">
 
 
-![](https://github.com/jan251991/api_documentation_writing_sample/blob/963d41400c5a905206e2d27dae9737a9eb939110/Create%20account.png)
 
 
 # Table of Contents
@@ -28,7 +27,7 @@ Stripe API can be used in test mode, which will not affect your live data or int
 
 To connect to the Stripe API navigate to Stripe and [register](https://dashboard.stripe.com/register) for an account.
 
-![](https://www.ejadlabs.com/wp-content/uploads/2020/07/STRIPE1.jpg)
+![](https://github.com/jan251991/api_documentation_writing_sample/blob/963d41400c5a905206e2d27dae9737a9eb939110/Create%20account.png)
 
 ## 3. Authentication
 Stripe API uses [API keys](https://stripe.com/docs/keys) to authenticate requests. After registering, you can view and manage your API keys in your Stripe Dashboard by navigating to **API keys** (in the top of the dashboard search for **keys** and click on **Developers > API keys**).

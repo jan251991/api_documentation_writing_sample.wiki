@@ -19,7 +19,7 @@ The Dell Docking Station WD19 is a device that connects all your electronic devi
 
 **Dell Docking Station WD19 130W**
 
->IMPORTANT NOTE! Update your computer’s BIOS, graphic drivers and the Dell Docking Station WD19 drivers to the latest versions available at [www.dell.com/support](https://www.dell.com/support) BEFORE using the docking station. Older BIOS versions and drivers could result your computer not recognizing the docking station or not functioning optimally. Always check if any recommended firmware is available for your docking station at [www.dell.com/support](https://www.dell.com/support).
+>**IMPORTANT:** Update your computer’s BIOS, graphic drivers and the Dell Docking Station WD19 drivers to the latest versions available at [www.dell.com/support](https://www.dell.com/support) BEFORE using the docking station. Older BIOS versions and drivers could result your computer not recognizing the docking station or not functioning optimally. Always check if any recommended firmware is available for your docking station at [www.dell.com/support](https://www.dell.com/support).
 
 ## Concept
 

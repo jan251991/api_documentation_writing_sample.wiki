@@ -4,7 +4,7 @@
 <img src="https://paymentsplugin.com/assets/blog-images/stripe-api-keys-large.png"  width="800" height="300">
 
 
-
+![](https://github.com/jan251991/api_documentation_writing_sample/blob/963d41400c5a905206e2d27dae9737a9eb939110/Create%20account.png)
 
 
 # Table of Contents

@@ -28,9 +28,9 @@ Your docking station comes with the components shown below. Contact Dell (see yo
 
 ![](https://dl.dell.com/content/guides/public/Html/wd19_userguide/images/GUID-EDBE17A0-EA30-4CC5-8193-65F5E8084C4F-low.jpg)
 
-1. Docking station with USB Type-C cable
-2. Power adapter
-3. Power cord
+**1. Docking station with USB Type-C cable**-
+**2. Power adapter**-
+**3. Power cord**-
 
 >**NOTE:** Before using the docking station, make sure that your system has a DisplayPort over USB Type-C designed to support the docking station. Dell Docking stations are supported with select Dell systems. See the [Dell Commercial Docking Compatibility Guide](https://www.dellemc.com/resources/en-us/asset/data-sheets/products/electronics-accessories/dell_docking_compatibility_guide.pdf.external) for the list of supported systems and recommended docking.
 

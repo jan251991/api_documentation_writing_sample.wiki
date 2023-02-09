@@ -40,7 +40,7 @@ This section provides a detailed explanation of Dell Docking Station WD19 130W p
 
 **Fig. 1 Top view**
 
-![](https://dl.dell.com/content/guides/public/Html/wd19_userguide/images/GUID-4F673E85-8300-4F69-9574-0D0ADD29A1BE-low.jpg)
+![](https://github.com/jan251991/api_documentation_writing_sample/blob/438b9451f559efeb68797434ed0b3c34f257039a/TOP%20VIEW.jpg)
 
 1. Power button
 

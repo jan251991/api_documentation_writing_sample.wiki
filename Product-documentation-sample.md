@@ -6,7 +6,7 @@ This User Guide contains information and detailed steps on setting up the Dell D
 # Table of Contents
 
 1. [Introduction](#Introduction)
-2. [Package contents](#Package contents)
+2. [Package contents](#Package-contents)
 3. Define the deliverable you will create for your target audience.
 4. Develop the UA asset.
 5. Publish the UA asset.

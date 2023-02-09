@@ -24,6 +24,8 @@ The Dell Docking Station WD19 is a device that connects all your electronic devi
 
 ## Package contents
 
+Your docking station comes with the components shown below. Contact Dell (see your invoice for contact information) if something is missing.
+
 ![](https://dl.dell.com/content/guides/public/Html/wd19_userguide/images/GUID-EDBE17A0-EA30-4CC5-8193-65F5E8084C4F-low.jpg)
 
 1. Docking station with USB Type-C cable

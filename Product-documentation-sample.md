@@ -30,6 +30,8 @@ The Dell Docking Station WD19 is a device that connects all your electronic devi
 2. Power adapter
 3. Power cord
 
+>**Note:** Before using the docking station, make sure that your system has a DisplayPort over USB Type-C designed to support the docking station. Dell Docking stations are supported with select Dell systems. See the [Dell Commercial Docking Compatibility Guide](https://www.dellemc.com/resources/en-us/asset/data-sheets/products/electronics-accessories/dell_docking_compatibility_guide.pdf.external) for the list of supported systems and recommended docking.
+
 ## Summary
 
 In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.

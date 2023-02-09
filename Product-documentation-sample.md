@@ -42,7 +42,8 @@ This section provides a detailed explanation of Dell Docking Station WD19 130W p
 
 ![](https://github.com/jan251991/api_documentation_writing_sample/blob/438b9451f559efeb68797434ed0b3c34f257039a/TOP%20VIEW.jpg)
 
-1. Power button
+**1. Power button**
+
 
 >**NOTE:** The dock button is designed to replicate your system's power button. If you connect the Dell Docking Station WD19 to supported Dell computers, the dock button works like your computer's power button and you can use it to power on/sleep/force shutdown the computer. The dock button is not functional when connected to unsupported Dell computers or non-Dell computers.
 

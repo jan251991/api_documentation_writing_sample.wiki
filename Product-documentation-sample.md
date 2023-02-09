@@ -54,6 +54,13 @@ This section provides a detailed explanation of Dell Docking Station WD19 130W p
 2. USB 3.1 Gen1 port with PowerShare
 3. Audio headset port
 
+**Fig. 3 Left side-view**
+
+![](https://github.com/jan251991/api_documentation_writing_sample/blob/f0304027964820912932de7f9bd6a2400de793bf/side%20view%20left.jpg)
+
+1. Wedge-shaped lock slot
+2. Kensington lock slot
+
 ### Detailed Overview
 
 In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.

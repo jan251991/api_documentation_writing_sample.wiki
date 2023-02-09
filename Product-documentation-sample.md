@@ -42,7 +42,7 @@ This section provides a detailed explanation of Dell Docking Station WD19 130W p
 
 ![](https://github.com/jan251991/api_documentation_writing_sample/blob/438b9451f559efeb68797434ed0b3c34f257039a/TOP%20VIEW.jpg)
 
-1. Power button- designed to replicate the power button of the laptop
+1. **Power button**- designed to replicate the power button of the laptop
 
 >**NOTE:** If you connect the Dell Docking Station WD19 to supported Dell computers, the dock button works like your computer's power button and you can use it to power on/sleep/force shutdown the computer. The dock button is not functional when connected to unsupported Dell computers or non-Dell computers.
 
@@ -50,18 +50,18 @@ This section provides a detailed explanation of Dell Docking Station WD19 130W p
 
 ![](https://github.com/jan251991/api_documentation_writing_sample/blob/c16a390c914c9084e062c736cf576e9b28dbfc7f/FRONT%20VIEW.jpg)
 
-1. USB 3.1 Gen1/Gen2 Type-C port
+1. **USB 3.1 Gen1/Gen2 Type-C port**
 
-2. USB 3.1 Gen1 port with PowerShare- enables you to charge your USB devices even when your computer is turned off.
+2. **USB 3.1 Gen1 port with PowerShare**- enables you to charge your USB devices even when your computer is turned off.
 
-3. Audio headset port
+3. **Audio headset port**
 
 **Fig. 3 Left side-view**
 
 ![](https://github.com/jan251991/api_documentation_writing_sample/blob/f0304027964820912932de7f9bd6a2400de793bf/side%20view%20left.jpg)
 
-1. Wedge-shaped lock slot- provides the lock head additional area to grab onto and create a more powerful grip on your equipment, thus deterring theft.
-2. Kensington lock slot- standard slot that can be paired with a standard security cable lock.
+1. **Wedge-shaped lock slot**- provides the lock head with additional area to grab onto and create a more powerful grip on your equipment, thus deterring theft.
+2. **Kensington lock slot**- a standard slot that can be paired with a standard security cable lock.
 
 ### Detailed Overview
 

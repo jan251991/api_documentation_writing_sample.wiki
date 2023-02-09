@@ -22,8 +22,13 @@ Figure 1. Dell Docking Station WD19 130W
 
 >**IMPORTANT:** Before using the docking station, you need to update your computer’s BIOS, graphic drivers, and the Dell Docking Station WD19 drivers to the latest versions available at [www.dell.com/support](https://www.dell.com/support). If you have older BIOS versions and drivers, it could result in your computer not recognizing the docking station or not functioning optimally. Be sure to always check if any recommended firmware is available for your docking station at [www.dell.com/support](https://www.dell.com/support).
 
-## Concept
+## Package contents
 
+![](https://dl.dell.com/content/guides/public/Html/wd19_userguide/images/GUID-EDBE17A0-EA30-4CC5-8193-65F5E8084C4F-low.jpg)
+
+1. Docking station with USB Type-C cable
+2. Power adapter
+3. Power cord
 
 ## Summary
 

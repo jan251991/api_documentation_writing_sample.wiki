@@ -34,9 +34,15 @@ Your docking station comes with the components shown below. Contact Dell (see yo
 
 >**NOTE:** Before using the docking station, make sure that your system has a DisplayPort over USB Type-C designed to support the docking station. Dell Docking stations are supported with select Dell systems. See the [Dell Commercial Docking Compatibility Guide](https://www.dellemc.com/resources/en-us/asset/data-sheets/products/electronics-accessories/dell_docking_compatibility_guide.pdf.external) for the list of supported systems and recommended docking.
 
-## Summary
+## Parts and Features
 
-In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+This section provides a detailed explanation of Dell Docking Station WD19 130W parts and features.
+
+**Fig. 1 Top view**
+
+![](https://dl.dell.com/content/guides/public/Html/wd19_userguide/images/GUID-4F673E85-8300-4F69-9574-0D0ADD29A1BE-low.jpg)
+
+1. Power button
 
 ### Detailed Overview
 

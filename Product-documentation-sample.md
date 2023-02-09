@@ -51,7 +51,9 @@ This section provides a detailed explanation of Dell Docking Station WD19 130W p
 ![](https://github.com/jan251991/api_documentation_writing_sample/blob/c16a390c914c9084e062c736cf576e9b28dbfc7f/FRONT%20VIEW.jpg)
 
 **1. USB 3.1 Gen1/Gen2 Type-C port**
+
 **2. USB 3.1 Gen1 port with PowerShare**- enables you to charge your USB devices even when your computer is turned off
+
 **3. Audio headset port**
 
 **Fig. 3 Left side-view**

@@ -24,38 +24,21 @@ In this short User Guide we will cover the basic features and capabilities of Ac
 
 - Searching locations
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img2.png"  width="400" height="150">
-
 - Current weather, by hour, daily and monthly
-
-
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img3.png"  width="400" height="150">
-
-
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img4.png"  width="200" height="150">
 
 - Radar
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img5.png"  width="400" height="250">
-
 - Minutecast
-
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img6.png"  width="400" height="250">
 
 - Air quality
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img7.png"  width="400" height="300">
-
 - Health and Activity
-
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img8.png"  width="800" height="250">
-
 
 # Main page navigation
 
 To get started, navigate to [AccuWeather](https://www.accuweather.com/).
 
-**AccuWeather main page**
+**AccuWeather welxcoming page**
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img9.png"  width="800" height="250">
 
@@ -71,3 +54,93 @@ To get started, navigate to [AccuWeather](https://www.accuweather.com/).
 9. **Monthly** - Weather forecast broken down by hour
 10. **Air Quality** - provides info on air quality for your location
 11. **Health & Activities** - provides info and suggestions for health and outdoor activities
+
+# Location search
+
+In the search bar, find the desired location and click on it. If you want to use your current location, click on **Use Current Location**
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img10.png"  width="300" height="250">
+
+# Breakdown of AccuWeather features
+
+## Today's weather
+
+By choosing a location in searchbar, you are navigated by default to Today's weather page, which contains a breakdown of all weather details for the current day.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img11.png"  width="400" height="400">
+
+## WinterCast
+
+WinterCast offers a detailed, visual tracking of snow precipitation.
+
+**Example:** 
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img6.png"  width="450" height="250">
+
+## Hourly weather
+
+Weather forecast broken down by hour.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img12.png"  width="400" height="400">
+
+## Daily weather
+
+Weather forecast broken down by day.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img13.png"  width="500" height="400">
+
+## Radar
+
+A detailed sattelite/ radar image of precipitation in real-time
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img14.png"  width="500" height="450">
+
+## MinuteCast
+
+A minute by minute tracking of precipitation.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img15.png"  width="500" height="320">
+
+## Monthly weather
+
+Weather forecast broken down by month.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img16.png"  width="450" height="500">
+
+## Air Quality
+
+This feature offers a detailed information on air quality.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img17.png"  width="450" height="550">
+
+## Health & Activities
+
+Detailed information on health and activity based on current weather conditions.
+
+**Example:**
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img18.png"  width="900" height="350">
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img19.png"  width="520" height="550">
+
+# Additional resources
+
+- [AccuWeather app for Android](https://play.google.com/store/apps/details?id=com.accuweather.android&hl=en&gl=US&pli=1)
+- [Accuweather app for iOS](https://apps.apple.com/us/app/accuweather-weather-alerts/id300048137)
+

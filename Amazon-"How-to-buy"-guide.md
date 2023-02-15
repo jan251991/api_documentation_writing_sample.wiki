@@ -30,4 +30,4 @@ The process of buying an item from the Amazon online store consists of several s
 
 2. You will be navigated to the Amazon dashboard
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/9d8e500e03b0e39a57938afe96b93aaaf976419f/amazondashboard.png"  width="400" height="480">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/9d8e500e03b0e39a57938afe96b93aaaf976419f/amazondashboard.png"  width="900" height="250">

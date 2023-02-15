@@ -85,4 +85,4 @@ In this guide, we will go with the **Add to Basket** option
 
 7. After clicking on the **Add to Basket** button, you will receive a message confirming the successful addition of the item to your basket. Next, click on the **Proceed to Checkout** button.
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/259555655d65c19f3584b259ca92ca3eafff5f12/addtobasket.png"  width="2500" height="750">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/259555655d65c19f3584b259ca92ca3eafff5f12/addtobasket.png"  width="2500" height="650">

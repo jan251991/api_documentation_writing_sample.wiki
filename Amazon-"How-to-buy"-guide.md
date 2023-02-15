@@ -64,7 +64,9 @@ The process of buying an item from the Amazon online store consists of several s
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bc62c9737d8e1e11cfc0b49294b18f8c58882cb3/quantity.png"  width="1250" height="500">
 
 
-***
+Other components present on the sidebar are:
+- Secure transaction - payment security system that encrypts your payment details, such as credit card number, bank account number, and address. 
+- Details about the item including where it dispatches from, who is the seller, return options as well as an option to add a gift.
 
-6. When you are ready to 
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/7d3b1f52a8634aa2d963e2b85e0809b5eb7d8b12/additionaloptions.png"  width="1250" height="500">
 

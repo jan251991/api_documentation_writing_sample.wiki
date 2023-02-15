@@ -24,4 +24,4 @@ In this short User Guide, we will cover the step-by-step process of buying an it
 
 1. Log in to your Amazon account
 
-<img src="https://i0.wp.com/onecore.net/wp-content/uploads/2018/01/Sample-Amazon-Login-Test-Case.png?resize=462%2C548&ssl=1"  width="400" height="250">
+<img src="https://i0.wp.com/onecore.net/wp-content/uploads/2018/01/Sample-Amazon-Login-Test-Case.png?resize=462%2C548&ssl=1"  width="400" height="380">

@@ -39,4 +39,4 @@ The process of buying an item from the Amazon online store consists of several s
 
 3. In the search bar, type the name of any item of your interest
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/1848d880771ad8a53f67a4ed498afe6c07db9345/searchbar.png"  width="600" height="250">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/9c8c2e942f12340e6a93437d05c828d1a11934cc/searchbar.png"  width="600" height="250">

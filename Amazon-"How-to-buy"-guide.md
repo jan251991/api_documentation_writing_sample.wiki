@@ -31,3 +31,7 @@ The process of buying an item from the Amazon online store consists of several s
 2. You will be navigated to the Amazon dashboard
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/9d8e500e03b0e39a57938afe96b93aaaf976419f/amazondashboard.png"  width="600" height="250">
+
+3. In the search bar, type the name of any item of your interest
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/1848d880771ad8a53f67a4ed498afe6c07db9345/searchbar.png"  width="600" height="250">

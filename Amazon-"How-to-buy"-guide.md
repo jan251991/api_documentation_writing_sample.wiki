@@ -79,3 +79,10 @@ Other components present on the sidebar are:
 - **Buy now** - an express purchase option that lets you review and change details, such as payment method and delivery speed, before placing your order, while still checking out quickly.
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/259555655d65c19f3584b259ca92ca3eafff5f12/buynow.png"  width="350" height="100">
+
+In this guide, we will go with the **Add to Basket** option
+***
+
+7. After clicking on **Add to Basket**, you will receive a message confirming the successful addition of the item to your basket.
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/259555655d65c19f3584b259ca92ca3eafff5f12/addtobasket.png"  width="600" height="200">

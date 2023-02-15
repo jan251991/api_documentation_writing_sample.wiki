@@ -1,6 +1,6 @@
 # How to perform a buy on Amazon
 
-<img src="http://lh5.ggpht.com/TpxeOgptQworHjromT4yoo05oHk72dSE0pVQowPfb3u3rozTwLjYUHxTpEzIYMemomQ"  width="400" height="300">
+<img src="http://lh5.ggpht.com/TpxeOgptQworHjromT4yoo05oHk72dSE0pVQowPfb3u3rozTwLjYUHxTpEzIYMemomQ"  width="300" height="300">
 
 
 

@@ -46,6 +46,6 @@ The process of buying an item from the Amazon online store consists of several s
 
 4. After choosing a product, you will be navigated to the item detail page. To the right, you can see a breakdown of the item price together with delivery costs, estimated date of delivery, location, and status of stock.
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/fc523f0f3e50991bbc3e53d24ff3831be564fa65/itemdetail.png"  width="550" height="250">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/72783316aac6a80d4fdd7dbb01075d75a3295c6a/itemdetail.png"  width="550" height="250">
 
 5. In addition, you can toggle the item Quantity if you prefer more than one

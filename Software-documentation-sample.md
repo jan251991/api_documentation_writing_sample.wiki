@@ -38,7 +38,7 @@ In this short User Guide we will cover the basic features and capabilities of Ac
 
 To get started, navigate to [AccuWeather](https://www.accuweather.com/).
 
-**AccuWeather welxcoming page**
+**AccuWeather welcoming page**
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bb29afea2808e6fc7459fd70d2ef66d84b3e5b97/img9.png"  width="800" height="250">
 

@@ -78,4 +78,4 @@ Other components present on the sidebar are:
 - **Add to Basket** - add the item to the basket and continue your purchase and check out.
 - **Buy now** - an express purchase option that lets you review and change details, such as payment method and delivery speed, before placing your order, while still checking out quickly.
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/259555655d65c19f3584b259ca92ca3eafff5f12/buynow.png"  width="300" height="250">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/259555655d65c19f3584b259ca92ca3eafff5f12/buynow.png"  width="500" height="250">

@@ -19,3 +19,9 @@ In this short User Guide, we will cover the step-by-step process of buying an it
 
 ## Prerequisites
 - [Amazon account](https://www.amazon.com/ap/register?openid.pape.max_auth_age=0&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=usflex&ignoreAuthState=1&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&prepopulatedLoginId=&failedSignInCount=0&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&disableLoginPrepopulate=1&switch_account=signin&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0)
+
+## Buying journey
+
+1. Log in to your Amazon account
+
+<img src="https://m.media-amazon.com/images/G/01/mobile-apps/dex/login-with-amazon/login-screen._TTH_.png"  width="800" height="250">

@@ -12,3 +12,6 @@
 4. [Return errors](#Return-errors)
 5. [Stripe API requests and responses](#Stripe-API-requests-and-responses)
 6. [Functionality](#Functionality)
+
+## Introduction 
+Amazon.com is a vast Internet-based enterprise that sells books, music, movies, housewares, electronics, toys, and many other goods, either directly or as the middleman between other retailers and Amazon.com's millions of customers.

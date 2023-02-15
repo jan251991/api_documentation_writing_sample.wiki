@@ -103,4 +103,4 @@ In this guide, we will go with the **Add to Basket** option
 
 9. When you are satisfied with your item order preferences, click on **Place Your Order and Pay**
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/fecf56773ecbea5eebd38f38bb94b3e130a9ff4c/finalcheckout.png"  width="300" height="700">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/fecf56773ecbea5eebd38f38bb94b3e130a9ff4c/finalcheckout.png"  width="400" height="700">

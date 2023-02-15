@@ -62,3 +62,9 @@ The process of buying an item from the Amazon online store consists of several s
 5. In addition, you can toggle the item Quantity if you prefer more than one
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/bc62c9737d8e1e11cfc0b49294b18f8c58882cb3/quantity.png"  width="1250" height="500">
+
+
+***
+
+6. When you are ready to 
+

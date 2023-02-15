@@ -22,6 +22,12 @@ In this short User Guide, we will cover the step-by-step process of buying an it
 
 ## Buying journey
 
+The process of buying an item from the Amazon online store consists of several steps:
+
 1. Log in to your Amazon account
 
 <img src="https://i0.wp.com/onecore.net/wp-content/uploads/2018/01/Sample-Amazon-Login-Test-Case.png?resize=462%2C548&ssl=1"  width="400" height="480">
+
+2. You will be navigated to the Amazon dashboard
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/9d8e500e03b0e39a57938afe96b93aaaf976419f/amazondashboard.png"  width="400" height="480">

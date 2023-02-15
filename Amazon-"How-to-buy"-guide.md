@@ -39,9 +39,9 @@ The process of buying an item from the Amazon online store consists of several s
 
 3. In the search bar, type the name of any item of your interest. Based on your search, Amazon will list all the products that they offer.
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/59238d8cc893a5980dc4567699329f17da2739a5/searchbar.png"  width="550" height="250">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/59238d8cc893a5980dc4567699329f17da2739a5/searchbar.png"  width="550" height="100">
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/8cb831ea341af60e6d98005b0b55f31e3e659d5e/searchresults.png"  width="750" height="450">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/8cb831ea341af60e6d98005b0b55f31e3e659d5e/searchresults.png"  width="850" height="450">
 
 
 4. After choosing a product, you will be navigated to the item detail page. To the right, you can see a breakdown of the item price together with delivery costs, estimated date of delivery, location, and status of stock.

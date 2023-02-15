@@ -65,8 +65,17 @@ The process of buying an item from the Amazon online store consists of several s
 
 
 Other components present on the sidebar are:
-- Secure transaction - payment security system that encrypts your payment details, such as credit card number, bank account number, and address. 
+- **Secure transaction** - payment security system that encrypts your payment details, such as credit card number, bank account number, and address. 
 - Details about the item including where it dispatches from, who is the seller, return options as well as an option to add a gift.
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/7d3b1f52a8634aa2d963e2b85e0809b5eb7d8b12/additionaloptions.png"  width="300" height="250">
 
+
+***
+
+6. When you decide to buy the item, you have 2 options:
+
+- **Add to Basket** - add the item to the basket and continue your purchase and check out.
+- **Buy now** - an express purchase option that lets you review and change details, such as payment method and delivery speed, before placing your order, while still checking out quickly.
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/520c408e7abdaf1448927048127dc11042a0b835/buynow.png"  width="300" height="250">

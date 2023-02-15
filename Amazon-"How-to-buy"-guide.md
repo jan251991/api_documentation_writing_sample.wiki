@@ -24,4 +24,4 @@ In this short User Guide, we will cover the step-by-step process of buying an it
 
 1. Log in to your Amazon account
 
-<img src="https://m.media-amazon.com/images/G/01/mobile-apps/dex/login-with-amazon/login-screen._TTH_.png"  width="800" height="250">
+<img src="https://m.media-amazon.com/images/G/01/mobile-apps/dex/login-with-amazon/login-screen._TTH_.png"  width="300" height="250">

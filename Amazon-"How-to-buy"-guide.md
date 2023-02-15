@@ -68,5 +68,5 @@ Other components present on the sidebar are:
 - Secure transaction - payment security system that encrypts your payment details, such as credit card number, bank account number, and address. 
 - Details about the item including where it dispatches from, who is the seller, return options as well as an option to add a gift.
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/7d3b1f52a8634aa2d963e2b85e0809b5eb7d8b12/additionaloptions.png"  width="800" height="300">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/7d3b1f52a8634aa2d963e2b85e0809b5eb7d8b12/additionaloptions.png"  width="300" height="100">
 

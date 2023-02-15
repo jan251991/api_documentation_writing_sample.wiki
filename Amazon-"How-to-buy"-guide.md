@@ -41,7 +41,7 @@ The process of buying an item from the Amazon online store consists of several s
 
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/9c8c2e942f12340e6a93437d05c828d1a11934cc/searchbar.png"  width="550" height="250">
 
-<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/8cb831ea341af60e6d98005b0b55f31e3e659d5e/searchresults.png"  width="600" height="250">
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/8cb831ea341af60e6d98005b0b55f31e3e659d5e/searchresults.png"  width="550" height="250">
 
 
 4. 

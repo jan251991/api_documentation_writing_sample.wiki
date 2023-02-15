@@ -1,6 +1,6 @@
 # How to perform a buy on Amazon
 
-<img src="https://paymentsplugin.com/assets/blog-images/stripe-api-keys-large.png"  width="800" height="300">
+<img src="http://lh5.ggpht.com/TpxeOgptQworHjromT4yoo05oHk72dSE0pVQowPfb3u3rozTwLjYUHxTpEzIYMemomQ"  width="800" height="300">
 
 
 

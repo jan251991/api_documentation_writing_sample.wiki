@@ -99,7 +99,7 @@ Weather forecast broken down by day.
 
 ## Radar
 
-A detailed sattelite/ radar image of precipitation in real-time
+A detailed sattelite/ radar image of precipitation in real-time.
 
 **Example:**
 
@@ -107,7 +107,7 @@ A detailed sattelite/ radar image of precipitation in real-time
 
 ## MinuteCast
 
-A minute by minute tracking of precipitation.
+A minute-by-minute tracking of precipitation.
 
 **Example:**
 
@@ -123,7 +123,7 @@ Weather forecast broken down by month.
 
 ## Air Quality
 
-This feature offers a detailed information on air quality.
+This feature offers detailed information on air quality.
 
 **Example:**
 

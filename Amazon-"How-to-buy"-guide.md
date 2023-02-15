@@ -44,4 +44,6 @@ The process of buying an item from the Amazon online store consists of several s
 <img src="https://github.com/jan251991/api_documentation_writing_sample/blob/8cb831ea341af60e6d98005b0b55f31e3e659d5e/searchresults.png"  width="550" height="250">
 
 
-4. 
+4. After choosing a product, you will be navigated to the item detail page
+
+<img src="https://github.com/jan251991/api_documentation_writing_sample/blob/fc523f0f3e50991bbc3e53d24ff3831be564fa65/itemdetail.png"  width="550" height="250">
